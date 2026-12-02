@@ -1,0 +1,10 @@
+{
+  "_nota": "Modelo por etapa del workflow (app/auto/llm.mjs → stageConfig). backend 'claude' = `claude -p` con la suscripción de Claude Code (model = alias del CLI: opus | sonnet | haiku | '' = default). backend 'openai' = API (OPENAI_API_KEY en tools/.env). Para cambiar el modelo que ESCRIBE: editá `writer` acá, o por env sin tocar el archivo: WF_WRITER_MODEL=sonnet · WF_WRITER_MODEL=openai:gpt-5. Mismo esquema para las otras etapas (WF_PLANNER_MODEL, WF_EVALUATOR_MODEL, …).",
+  "planner": { "backend": "claude", "model": "opus", "timeout_ms": 420000 },
+  "writer": { "backend": "claude", "model": "opus", "timeout_ms": 300000 },
+  "evaluator": { "backend": "claude", "model": "opus", "timeout_ms": 300000 },
+  "global_evaluator": { "backend": "claude", "model": "opus", "timeout_ms": 300000 },
+  "factual_checker": { "backend": "claude", "model": "opus", "timeout_ms": 300000 },
+  "repaso": { "backend": "claude", "model": "opus", "timeout_ms": 600000 },
+  "limits": { "repair_cycles_per_field": 2, "repair_cycles_per_application": 6, "pass_score": 80, "min_dimension": 3 }
+}

@@ -1,0 +1,2 @@
+STRATEGY: identity
+Present a concise professional identity calibrated to the role, not a chronological CV. Distinguish total career length from years in the specific discipline the role asks for, using only the intervals in the evidence. Use current and past roles accurately (current situation as stated in the candidate's constraints). Choose a small number of relevant themes; no universal canned opening. Say what the candidate did, concrete and dated, instead of a generic arc phrase.

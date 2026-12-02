@@ -1,0 +1,39 @@
+{
+ "application_id": 58,
+ "slug": "ueni-fixture",
+ "as_of": "2026-11-24",
+ "posting": {
+  "title": "Technical Product Manager - AI",
+  "company": "UENI Ltd",
+  "url": "https://ueni.recruitee.com/o/technical-product-manager-ai",
+  "language": "en",
+  "text": "ueni.com — Technical Product Manager — AI · Remote (São Paulo, Brazil / LATAM) · Product\n\nueni.com is looking for a Technical Product Manager with a strong focus on artificial intelligence to help shape and deliver technically ambitious products for our business customers.\n\nThis role is ideal for someone who can bridge product, engineering, and leadership: translating medium-level specifications into practical solutions, exploring new technologies independently, and making thoughtful decisions about how AI should be designed and deployed.\n\nWhat you'll do\n- Define, prioritise, and manage AI-focused product initiatives from discovery through delivery.\n- Understand AI modelling concepts and evaluate the trade-offs between local, cloud, and hybrid processing.\n- Help design and assess technical workflows involving image processing, automation, data handling, and AI-powered features.\n- Test experimental solutions, prototypes, and emerging tools independently.\n- Assess feasibility, risks, performance, cost, scalability, and user impact.\n- Challenge assumptions and push back constructively when a proposed approach is unclear, inefficient, or unlikely to deliver the desired outcome.\n- Create clear product documentation, specifications, acceptance criteria, and priorities.\n- Coordinate delivery across technical and non-technical stakeholders.\n- Monitor outcomes and use feedback, data, and experimentation to improve products over time.\n\nJob requirements\n- Approximately 5-10 years of experience in product management, technical product management, or a related field.\n- Strong understanding of AI and machine-learning concepts, including the ability to work effectively with technical specialists.\n- Experience evaluating or delivering AI-powered products, automation, image-processing workflows, or similar technical systems.\n- Ability to understand and discuss technical architecture, APIs, data flows, model limitations, and deployment choices.\n- Strong analytical and critical-thinking skills.\n- Comfortable working with incomplete information and turning broad requirements into actionable plans.\n- A highly autonomous working style, with the curiosity to investigate and test solutions independently.\n- Confidence communicating with senior leadership and engineering teams.\n- Willingness to challenge ideas constructively and make evidence-based recommendations.\n- You must be able to work effectively with distributed international teams and communicate fluently in English."
+ },
+ "company_brief": "VERIFIED FACTS\n\nModel. UENI is deliberately NOT a DIY builder: the customer fills a questionnaire, UENI's team builds the site (design, copy, domain, email, SSL, bookings, store, local SEO) and delivers in 7 days, money-back guaranteed. Entry offers run $79 launch / ~$25-59 per month, i.e. one-tenth of agency or freelance pricing. Incorporated 29-Dec-2014 in London after co-founder Anh had a toothache and he and Christine Telyan could not find an available dentist online. The about page says the product has gone through \"five major product iterations\" (ueni.com/about-us).\n\nScale. 650k-750k small-business sites built across 11 countries (the company quotes both figures); 120+ people, 28 nationalities, fully remote across the Americas, UK and Europe. Third-party estimates (Latka 2024, Tracxn/CB Insights): ~$30-32M raised, ~$32M ARR - treat as unverified.\n\nCurrent strategic bet: AI discoverability. Their thesis is that customers now find businesses through AI assistants and voice, so the site must be machine-readable: automatic schema markup, NAP consistency pushed across directories, and sites \"updated automatically as AI algorithms evolve\" (blog, updated 27-May-2026). Product work in 2026 was mostly editor/layout depth - Advanced Layouts, customisable pages (blog, Apr-May 2026).\n\nCulture, in their words. \"Not corporate, not a startup.\" \"You will be given responsibility from day one.\" \"Everyone talks to customers, and this keeps us honest.\" Equity across the org; annual training budget.\n\nINTERPRETATION (flagged as such)\n\n1. The real constraint is unit economics, not novelty. A human-built site at $79-$300 only works if the production line is heavily automated. The posting's emphasis on local vs cloud vs hybrid processing, cost, scalability and image-processing workflows reads as AI applied to the internal factory - content generation, photo handling, QA at 750k-site scale - not as shipping a chatbot. Answers should speak to cost-per-unit and throughput, not model benchmarks.\n\n2. This is likely the first/only dedicated AI product role. The careers page shows just three openings - two Dominican-Republic ops roles and this one. There is probably no AI org to lean on; hence \"highly autonomous\", \"test prototypes independently\", \"comfortable with incomplete information\".\n\n3. \"Challenge assumptions and push back constructively\" is listed twice, in duties and requirements. With five product pivots behind them and a founder-led team, they appear to be hiring someone who will tell senior leadership when an AI idea will not pay off.\n\n4. Mission framing is accessibility, not technology: \"let every small business owner have a beautiful, professional online presence without breaking the bank or losing their weekends.\" AI is a means to keeping that price point, which is a genuine fit with bringing financial/digital tools to underserved users.\n\nSources: https://ueni.com/en-us/about-us/ (fetched 2026-11-21); https://ueni.recruitee.com/ (open roles + culture copy, 2026-11-21); https://ueni.com/blog/make-small-business-discoverable-ai/ (updated 2026-05-27); https://ueni.com/en-us/done-for-you-website/ (feature list, 2026-11-21); https://ueni.com/blog/give-your-website-a-facelift-with-the-new-advanced-layouts/ (Apr 2026, via search snippet); https://www.linkedin.com/in/christine-telyan/ (co-founder bio); https://getlatka.com/companies/ueni (~$32.1M ARR est. 2024, third-party); https://www.cbinsights.com/company/ueni (funding ~$30M, third-party)",
+ "cv_file": "cv-zapp-ai-pm-en",
+ "fields": [
+  {
+   "field_ref": 5,
+   "label": "Cover letter (Cover letter)",
+   "field_type": "file",
+   "clase": "cover_file",
+   "max_chars": 3500,
+   "required": false
+  },
+  {
+   "field_ref": 11,
+   "label": "Why are you the best fit for this job?  *",
+   "field_type": "text",
+   "clase": "desarrollo",
+   "max_chars": 1800,
+   "required": true
+  }
+ ],
+ "declared_interest": "En los últimos años lideré equipos de tecnología y fui responsable de las definiciones de producto. Con AI volviéndose parte esencial en el desarrollo de software, tengo claro que quiero seguir liderando equipos y siendo dueño del producto, mientras incorporamos herramientas que aseguren la robustez, defensibilidad, escala y calidad en general. Este rol conecta todos los puntos que me interesan.",
+ "candidate_instruction": "",
+ "qa_previas": [],
+ "version_anterior": null,
+ "previous_output_2026-11-24": {
+  "cover": "I’ve worked on products for merchants and small businesses that did not have technical teams of their own. At SimpleFi, we built payment infrastructure for merchants, and NaturalOrder now includes tools for small card stores to keep their online inventory in sync."
+ }
+}

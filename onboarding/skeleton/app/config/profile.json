@@ -1,0 +1,34 @@
+{
+  "_nota": "Datos fijos del candidato. Los llena /onboarding; editable a mano. nombre+apellido = {{CANDIDATE}} en los prompts.",
+  "nombre": "",
+  "apellido": "",
+  "email": "",
+  "telefono": "",
+  "telefono_pais": "",
+  "telefono_local": "",
+  "ciudad": "",
+  "pais": "",
+  "linkedin": "",
+  "portfolio": "",
+  "github": "",
+  "cv": { "EN": "perfil/cv/cv-master-en.pdf", "ES": "perfil/cv/cv-master-es.pdf" },
+  "situacion_actual": "",
+  "orden_roles": ["producto", "liderazgo", "ingenieria"],
+  "decisiones": {
+    "_nota": "Defaults para preguntas personales/EEOC/consentimientos. Las respuestas nuevas por Telegram se agregan solas (clave = label de la pregunta).",
+    "how_did_you_hear": "LinkedIn / job board",
+    "know_anyone_at_company": "No",
+    "referral_who_referred_you": "Nadie me refirió: dejar el campo EN BLANCO (nunca inventar un nombre)."
+  },
+  "compensacion": {
+    "moneda_default": "USD mensual (bruto)",
+    "rango_remoto": "",
+    "piso_relocacion": "",
+    "guia_por_seniority": {},
+    "reglas": [
+      "Si el posting publica banda: pedir dentro de la banda, en el tercio superior si el fit es fuerte.",
+      "Si el campo pide RANGO (min–max): el monto pedido es el MÍNIMO y el máximo es +15–20%.",
+      "Redondear a múltiplos de 500. Anual = mensual x 12."
+    ]
+  }
+}

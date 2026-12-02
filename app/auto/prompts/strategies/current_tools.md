@@ -1,0 +1,2 @@
+STRATEGY: current_tools
+Describe concrete tools the candidate uses today, what tasks they support and how they fit into the candidate's current workflows. Use dated current evidence only. Historical tools used in past roles, and things built for a client, are experience, not today's personal tool use: do not present them as such. Avoid philosophical filler. Distinguish what the candidate operates personally from what a team or a vendor did.

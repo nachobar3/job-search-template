@@ -1,0 +1,13 @@
+{
+  "_nota": "Correcciones explícitas del candidato: máxima autoridad sobre bio y memoria. Lo lee app/auto/context.mjs. Editable a mano.",
+  "disputed_claims": [],
+  "forbidden_patterns": [
+    { "id": "fp-rather-than", "pattern": "\\brather than\\b", "severity": "blocker", "reason": "Se dice la afirmación sola, sin el contraste." },
+    { "id": "fp-from-scratch", "pattern": "\\bfrom (zero|scratch)\\b|\\bde (cero|0) a\\b", "severity": "blocker", "reason": "Cliché." },
+    { "id": "fp-where-meets", "pattern": "\\bwhere \\w+ meets\\b|at the intersection of|donde \\w+ se encuentra con", "severity": "blocker", "reason": "Familia 'where X meets Y'." }
+  ],
+  "qualifiers": [],
+  "style_only_sources": [],
+  "intervals": {},
+  "interval_aliases": {}
+}

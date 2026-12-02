@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Test form (mock Greenhouse)</title>
+<style>body{font:15px sans-serif;max-width:640px;margin:30px auto}label{display:block;margin:12px 0 3px;font-weight:600}input,textarea{width:100%;padding:7px;font:inherit}textarea{min-height:120px}</style>
+</head><body>
+<h1>Mock application form</h1>
+<p>Form de prueba para validar el worker (imita ids de Greenhouse). No envía a ningún lado.</p>
+<form id="app" onsubmit="event.preventDefault(); document.getElementById('done').textContent='SUBMITTED (mock)';">
+  <label for="first_name">First name</label><input id="first_name" name="first_name">
+  <label for="last_name">Last name</label><input id="last_name" name="last_name">
+  <label for="email">Email</label><input id="email" type="email" name="email">
+  <label for="phone">Phone</label><input id="phone" type="tel" name="phone">
+  <label for="resume">Resume/CV</label><input id="resume" type="file" name="resume">
+  <label for="ln">LinkedIn Profile</label><input id="ln" name="ln" aria-label="LinkedIn Profile">
+  <label for="web">Website / Portfolio</label><input id="web" name="web" aria-label="Website Portfolio">
+  <label for="city">What city do you reside in?</label><input id="city" name="city" aria-label="What city do you reside in?">
+  <label for="cover_letter_text">Cover letter</label><textarea id="cover_letter_text" name="cover_letter_text"></textarea>
+  <br><br><button id="submit_app" type="submit">Submit Application</button>
+  <span id="done" style="color:green;font-weight:700;margin-left:10px"></span>
+</form>
+</body></html>

@@ -1,0 +1,19 @@
+.playwright-mcp/
+*.tmp
+# secretos — nunca commitear
+.env
+tools/.env
+*.env
+# app
+app/node_modules/
+app/data/*.db
+app/data/*.db-*
+__pycache__/
+app/data/*.log
+app/data/packs/
+app/data/traces/
+app/data/inv/
+app/data/tmp/
+# documentos del candidato (solo entrada del onboarding)
+onboarding/input/*
+!onboarding/input/.gitkeep

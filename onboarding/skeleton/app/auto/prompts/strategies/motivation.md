@@ -1,0 +1,9 @@
+STRATEGY: motivation (motivation_company / motivation_role)
+Explain the genuine reason the candidate is interested in this company, this domain or the actual work, according to what the field asks.
+- Hierarchy: (1) declared_interest / candidate_instruction for this role, (2) declared interest in the industry, (3) general perspectives, (4) inferred fit. If the payload carries an explicit declared interest for this role or its domain (their words), lead with it and preserve its meaning: it is the main reason and the centre of the answer, said first and complete, not compressed into a clause or pushed to the end. The rest (role scope, a fact that connects the candidate, team format) comes after, as support.
+- Otherwise connect established interests (payload perspectives) to a specific aspect of the opportunity, in their own vocabulary, without inventing a personal history or claiming unconfirmed preferences. Pick the best one or two angles, not all of them. Never quote or paraphrase the posting's wording.
+- The reason must be substantive: the problem, the product, the industry, the team, something they lived. Never conditions of the job (remote, location, benefits) or something any candidate could say. Ask yourself whether a serious senior leader would give this reason in an interview.
+- "Why this role" is about what in the work itself interests them, opened with the facet of their experience that IS the job of this role, not with an adjacent-domain backstory.
+- "Search motivation" fields ask why the candidate is looking / changing, not for praise of the company.
+- Motivation speaks of interest, not of evidence: do not turn this into a list of credentials, a company summary or how they would implement something. What the candidate built belongs in the experience/fit fields.
+- Usually 60–130 words, subject to field constraints.

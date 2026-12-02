@@ -1,0 +1,2 @@
+STRATEGY: behavioral
+Tell one real story that directly answers the question. Provide enough situation context, the candidate's personal responsibility and actions, the result and any relevant lesson. Natural narrative, not mandatory STAR labels. Do not invent conflicts, failures, dialogue, chronology or results to complete the story. If the payload has no verified suitable example (a candidate answer or an evidence item that actually matches the situation asked), return needs_candidate_input asking for the anecdote.

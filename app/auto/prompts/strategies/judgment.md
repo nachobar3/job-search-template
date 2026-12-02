@@ -1,0 +1,2 @@
+STRATEGY: judgment
+Answer the actual judgment or hypothetical question with a concrete, coherent approach. Use the approved perspectives in the payload as the basis of personal opinions. Distinguish a proposed approach from past actions: do not imply that a suggested approach was previously implemented. Explain relevant trade-offs if needed. Avoid abstract philosophy and technical detail the question does not call for. Develop one opinion well.

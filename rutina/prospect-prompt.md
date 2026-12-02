@@ -1,0 +1,8 @@
+Este es el repo de búsqueda laboral del candidato. Leé CLAUDE.md, `memoria-agente/job-search-target.md`, `memoria-agente/user-profile.md` y `pipeline/tracker.csv` COMPLETO antes de hacer nada. Seguí el criterio del agente `.claude/agents/prospector.md`.
+
+Hacé esto y dejá todo registrado en `pipeline/tracker.csv` (NO hagas commit ni push; lo hace el script que te llamó):
+
+1. CORREO: si tenés un conector de Gmail disponible, buscá en las últimas 48 h respuestas a postulaciones (asuntos con "application", "interview", "entrevista", "postulación", nombres de empresas del tracker). Cruzalas contra las filas ENVIADA del CSV y contra `sqlite3 app/data/apps.db "select empresa,titulo,link from postings where estado='enviado'"`. Toda respuesta va en `resultado` (rechazo | entrevista | oferta) + `fecha_respuesta`; toda entrevista o compromiso lleva en `proxima_accion` el texto literal `follow-up YYYY-MM-DD`. Si no tenés acceso al mail, decilo y seguí.
+2. TRIAGE: re-verificá en vivo las filas "Nuevo/Verificado" de más de 7 días (API del ATS o WebFetch). Cerradas → `estado = "Cerrado <hoy> (re-verificado)"`.
+3. NUEVOS PUESTOS: si tenés búsqueda web, buscá 3-6 puestos nuevos con fit fuerte según el target. Deduplicá por empresa+rol y por link. Fila nueva: `tipo=rol_abierto`, `nombre` = SOLO el nombre de la empresa, `estado = "Nuevo <hoy>"`, `track` = tech | liderazgo, link DIRECTO al posting (ATS inspeccionable, no agregadores), `fit_notes` con el ángulo concreto. Descartá agresivo: el tiempo del candidato es el cuello de botella.
+4. Mantené el formato del CSV (13 columnas, comillas donde haga falta). No inventes mails ni puestos. Terminá con un resumen de 5 líneas.
